@@ -72,7 +72,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 .nav ul a.cta{background:var(--pink);color:var(--plum)}
 </style>
 <nav class="nav" aria-label="Main">
-  <a class="me" href="#top"><img src="a/paw.svg" alt="">Razan Fawzi</a>
+  <a class="me" href="#top"><img src="favicon.svg" alt="">Razan Fawzi</a>
   <ul><li><a href="#work">Projects</a></li><li><a href="#about">About</a></li><li><a class="cta" href="#contact">Say hello</a></li></ul>
 </nav>
 
@@ -87,10 +87,15 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 @keyframes paperin{from{opacity:0;transform:translateY(40px) scale(.94)}}
 .archbox>img{position:absolute;inset:0;width:100%;height:100%}
 .archbox .shut{opacity:0}.paperw.blink .shut{opacity:1}.paperw.blink .open{opacity:0}
-.ah{position:absolute;inset:0;margin:0;font-weight:600;text-transform:uppercase;color:var(--brown);font-size:clamp(8px,1.02vw,13px);letter-spacing:.02em;line-height:1}
-.ah .scr{position:absolute;left:24%;width:52%;top:27%;height:auto;animation:write 1.8s var(--ease) .5s both}
-.ah span{position:absolute;top:75.5%;white-space:nowrap}
-.ah .l{left:9.5%}.ah .c{left:50%;transform:translateX(-50%);font-weight:800}.ah .r{right:9.5%}
+.archbox{container-type:inline-size}
+.ah{position:absolute;left:4.6%;right:3.4%;top:47.3%;margin:0;text-align:center;font-weight:800;font-stretch:100%;text-transform:uppercase;color:var(--brown);font-size:3.14cqw;line-height:1.26;letter-spacing:0}
+.ah .ln{display:table;margin:0 auto;white-space:nowrap}
+.ah .t{display:inline-block;animation:rise 1s var(--ease) .45s both}
+.ast{position:absolute;z-index:2;display:block}
+.ast img{display:block;width:100%;filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(0 5px 8px rgba(43,20,49,.18));animation:popin .8s var(--ease) both}
+.ast:hover img{animation:var(--a) .9s var(--ease) both}
+.ast.pen{left:22%;top:54.9%;width:6.24%}.ast.pen img{animation-delay:.8s}
+.ast.fol{left:72.45%;top:53.1%;width:7.8%}.ast.fol img{animation-delay:.95s}
 .burst{position:absolute;z-index:1;pointer-events:none;width:clamp(50px,7vw,96px)}
 .burst path{fill:none;stroke:#fff;stroke-width:9;stroke-linecap:round}
 .stk2{all:unset;position:absolute;z-index:3;left:var(--x);top:var(--y);width:var(--w);cursor:pointer;will-change:transform}
@@ -110,14 +115,16 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
  .stk2,.die{transition:none;left:var(--mx,var(--x));top:var(--my,var(--y));width:var(--mw,var(--w))}
  .stk2:not([style*="--mx"]),.die:not([style*="--mx"]),.burst{display:none}
  .stk2 .tag{display:none}
- .paperw{width:94vw}.ah .l,.ah .r{display:none}.ah{font-size:11px}}
+ .paperw{width:94vw}.ah{left:8%;right:8%;top:37%;font-size:3.5vw}.ast.pen{left:12%;top:55%;width:8%}.ast.fol{left:78%;top:55%;width:9%}}
 </style>
 <header class="hero" id="top">
   <div class="paperw" id="arch">
     <div class="archbox">
       <img class="open" src="a/arch-open.svg" alt="">
       <img class="shut" src="a/arch-closed.svg" alt="">
-      <h1 class="ah"><img class="scr" src="a/logo.svg" alt="Portfolio"><span class="l">Visual designer &amp; illustrator</span><span class="c">Razan Fawzi</span><span class="r">CV &amp; portfolio 2026</span></h1>
+      <h1 class="ah"><span class="t"><span class="ln">Hi there, I’m Razan a visual</span> <span class="ln">designer &amp; illustrator</span></span></h1>
+      <span class="ast pen" style="--a:scribble"><img src="a/pencil.svg" alt=""></span>
+      <span class="ast fol" style="--a:flip"><img src="a/folder.svg" alt=""></span>
     </div>
   </div>
 </header>
@@ -152,24 +159,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
  .hi .die{left:var(--tx,var(--x));top:var(--ty,var(--y));width:var(--tw,var(--w))}.hi .die:not([style*="--tx"]){display:none}}
 @media(max-width:700px){.hi{padding:46vw 16px 50vw;min-height:0}}
 </style>
-<section class="band hi" aria-labelledby="hi">
-  <div class="die" aria-hidden="true" data-sp="0.08" style="--tx:4%;--ty:calc(100% - 22vw);--tw:17vw;--mx:1%;--my:calc(100% - 34vw);--mw:33vw;--x:8%;--y:56%;--w:14vw;--r:-4deg;--a:rock;--dl:0.00s"><img src="a/armchair.svg" alt=""></div>
-  <div class="die" aria-hidden="true" data-sp="-0.16" style="--tx:40%;--ty:4%;--tw:8vw;--mx:38%;--my:6%;--mw:15vw;--x:15%;--y:8%;--w:5.5vw;--r:16deg;--a:flip;--dl:0.06s"><img src="a/folder.svg" alt=""></div>
-  <div class="die" aria-hidden="true" data-sp="0.12" style="--tx:86%;--ty:6%;--tw:8vw;--x:2%;--y:24%;--w:8vw;--r:-9deg;--a:hop;--dl:0.12s"><img src="a/bunny.svg" alt=""></div>
-  <div class="die" aria-hidden="true" data-sp="-0.2" style="--tx:12%;--ty:5%;--tw:6vw;--mx:7%;--my:3%;--mw:12vw;--x:74%;--y:17%;--w:4.5vw;--r:-20deg;--a:clink;--dl:0.18s"><img src="a/bottles.svg" alt=""></div>
-  <div class="die" aria-hidden="true" data-sp="0.1" style="--tx:70%;--ty:2.5%;--tw:14vw;--mx:66%;--my:1%;--mw:27vw;--x:86%;--y:5%;--w:10vw;--r:-11deg;--a:flip;--dl:0.24s"><img src="a/sketchbook.svg" alt=""></div>
-  <div class="die" aria-hidden="true" data-sp="-0.07" style="--tx:72%;--ty:calc(100% - 23vw);--tw:14vw;--mx:70%;--my:calc(100% - 38vw);--mw:24vw;--x:83%;--y:47%;--w:12vw;--r:24deg;--a:scribble;--dl:0.30s"><img src="a/pencil.svg" alt=""></div>
-  <div class="die" aria-hidden="true" data-sp="0.18" style="--tx:50%;--ty:calc(100% - 13vw);--tw:5vw;--mx:49%;--my:calc(100% - 17vw);--mw:9vw;--x:76%;--y:76%;--w:3.4vw;--r:19deg;--a:hop;--dl:0.36s"><img src="a/paw.svg" alt=""></div>
-  <div class="die" aria-hidden="true" data-sp="-0.12" style="--tx:25%;--ty:calc(100% - 15vw);--tw:9vw;--x:58%;--y:83%;--w:8vw;--r:-5deg;--a:swim;--dl:0.42s"><img src="a/fish-plate.svg" alt=""></div>
-  <div class="die" aria-hidden="true" data-sp="0.15" style="--x:31%;--y:89%;--w:4vw;--r:13deg;--a:hop;--dl:0.48s"><img src="a/envelope.svg" alt=""></div>
-  <div class="die" aria-hidden="true" data-sp="-0.09" style="--x:91%;--y:80%;--w:5.5vw;--r:8deg;--a:rock;--dl:0.54s"><img src="a/tote.svg" alt=""></div>
-  <div class="intro">
-    <h2 id="hi">Hello there,<br>I’m Razan.</h2>
-    <p>I’m a visual designer and illustrator specialising in branding, visual identity and illustration. I combine creative experimentation with technical precision to craft distinctive identities and engaging experiences across diverse industries.</p>
-    <p>Since 2023 I’ve been a Visual Designer at <strong>Foursee</strong>, a multidisciplinary design studio, leading projects across branding, illustration, animation, packaging, digital, print and environmental design.</p>
-    <ul class="tags"><li>Brand identity systems</li><li>Illustration</li><li>Packaging</li><li>Merch &amp; apparel</li><li>2D animation</li><li>Typography</li><li>Editorial</li></ul>
-  </div>
-</section>
+
 
 <style>
 .ribbon{background:var(--peri);color:#fff;overflow:hidden;border-block:1px solid #1d1416;padding:14px 0}
@@ -312,7 +302,7 @@ dialog[open]{animation:pgin .7s var(--ease)}@keyframes pgin{from{opacity:0;trans
 .phero .n{font-weight:800;color:var(--pink);font-size:15px}
 .phero h2{font-size:clamp(56px,12vw,168px);font-stretch:125%;font-weight:900;letter-spacing:-.02em;margin:10px 0 14px;animation:rise 1s var(--ease) .15s both}
 .phero .sc{display:inline-block;font-weight:700;padding:8px 16px;border-radius:99px;background:var(--pink);color:var(--plum);font-size:15px}
-.pbody{max-width:1240px;margin:0 auto;padding:clamp(28px,5vw,72px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:clamp(24px,5vw,72px);align-items:start}
+.pbody{max-width:calc(1240px + 2 * max(5vw,16px));margin:0 auto;padding:clamp(28px,5vw,72px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:clamp(24px,5vw,72px);align-items:start}
 .pinfo{position:sticky;top:96px;display:flex;flex-direction:column;gap:14px}
 .pinfo p{margin:0;font-size:17px}
 .pinfo .note{font-size:14px;color:var(--soft)}
@@ -331,7 +321,7 @@ dialog[open]{animation:pgin .7s var(--ease)}@keyframes pgin{from{opacity:0;trans
 @media (prefers-reduced-motion:reduce){.pimgs img{opacity:1;transform:none}}
 </style>
 <dialog id="dlg" aria-labelledby="dt" data-lenis-prevent>
-  <div class="pbar"><button type="button" class="home" id="home" data-cur="Home"><img src="a/paw.svg" alt=""><span>Razan Fawzi</span></button><span class="ct" id="pct"></span><div class="pr"><button type="button" id="close" data-cur="Back">← All projects</button><button type="button" id="nextp" data-cur="Next">Next →</button></div></div>
+  <div class="pbar"><button type="button" class="home" id="home" data-cur="Home"><img src="favicon.svg" alt=""><span>Razan Fawzi</span></button><span class="ct" id="pct"></span><div class="pr"><button type="button" id="close" data-cur="Back">← All projects</button><button type="button" id="nextp" data-cur="Next">Next →</button></div></div>
   <header class="phero"><div class="in" id="phero"></div></header>
   <div class="pbody"><div class="pinfo" id="pinfo"></div><div class="pimgs" id="pimgs"></div></div>
   <button class="pnext" type="button" id="pnext" data-cur="Next project"></button>
@@ -412,14 +402,7 @@ if(!rm&&'IntersectionObserver' in window){
 }
 const stks=[...document.querySelectorAll('.stk')],hs=[...document.querySelectorAll('.stk2,.die')];let mx=0,my=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
 document.querySelectorAll('.stk2').forEach(b=>b.addEventListener('click',()=>{location.hash=b.dataset.id}));
-const hiS=document.querySelector('.hi');
-/* keep stickers off the text: hide any whose drift range could reach the intro */
-const intro=document.querySelector('.intro');
-const fit=()=>{const M=44,ix=intro.offsetLeft-M,iy=intro.offsetTop-M,iw=intro.offsetWidth+M*2,ih=intro.offsetHeight+M*2;
-  hiS.querySelectorAll('.die').forEach(d=>{if(getComputedStyle(d).display==='none')return;const x=d.offsetLeft,y=d.offsetTop,w=d.offsetWidth,h=d.offsetHeight;
-    const hit=x<ix+iw&&x+w>ix&&y<iy+ih&&y+h>iy;d.style.visibility=hit?'hidden':''})};
-if('ResizeObserver' in window){const fro=new ResizeObserver(fit);fro.observe(hiS);fro.observe(intro)}else{addEventListener('resize',fit)}
-fit();if(document.fonts)document.fonts.ready.then(fit);if(rm||!('IntersectionObserver' in window))hiS.classList.add('go');else{const hio=new IntersectionObserver(es=>{if(es[0].isIntersecting){hiS.classList.add('go');hio.disconnect()}},{threshold:.2});hio.observe(hiS)}
+
 function frame(t){
   if(lenis)lenis.raf(t);
   if(!rm){const vh=innerHeight;
